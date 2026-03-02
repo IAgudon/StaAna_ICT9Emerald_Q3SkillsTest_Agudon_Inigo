@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dolphin">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path d="M150,100 Q170,80 180,90 Q190,100 180,110 Q160,100 150,100 Z" fill="#4a90e2" opacity="0.8"/>
+            <ellipse cx="100" cy="100" rx="60" ry="35" fill="#5ba3f5" opacity="0.9"/>
+            <path d="M40,90 Q30,80 25,85 Q20,90 25,95 Q35,95 40,100 Z" fill="#4a90e2" opacity="0.8"/>
+            <path d="M80,110 Q70,120 70,130 Q70,135 75,135 Q80,130 85,120 Z" fill="#4a90e2" opacity="0.8"/>
+            <circle cx="120" cy="90" r="5" fill="#333"/>
+            <path d="M130,95 Q140,90 145,95" stroke="#333" stroke-width="2" fill="none"/>
+        </svg>
+    </div>
+    <nav class="navbar">
+        <div class="logo">Dolpfare Guides</div>
+        <ul class="nav-links">
+            <li><a onclick="showPage('home')">Home</a></li>
+            <li><a onclick="showPage('destinations')">Discounted Destinations</a></li>
+            <li><a onclick="showPage('help')">Help</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a class="book" onclick="showPage('registration')">Book Now</a>
+            <a class="create-btn" onclick="showPage('registration')">Create Account</a>
+        </div>
+    </nav>
+    <div id="home" class="page active">
+        <section class="hero">
+            <div class="home-content">
+                <h1>Welcome to Dolpfare Guides</h1>
+                <p>Your journey to seamless travel begins here. Book your tickets, check schedules, and explore exciting destinations with ease.</p>
+                <div class="home-buttons">
+                    <button class="home-btn primary" onclick="showPage('registration')">Get Started</button>
+                    <button class="home-btn secondary" onclick="showPage('registration')">Learn More</button>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="registration" class="page">
+        <section class="hero">
+            <div class="registration-card">
+                <div class="left-panel">
+                    <div class="profile-placeholder">
+                        Profile Image
+                    </div>
+                    <input type="file">
+                    <button class="upload-btn">Upload Photo</button>
+                </div>
+                <div class="right-panel">
+                    <h1>REGISTRATION</h1>
+                    <p class="instructions">
+                        Please fill out all required fields in the registration form with accurate information.
+                    </p>
+                    <form>
+                        <label>First Name</label>
+                        <input type="text">
+                        <label>Last Name</label>
+                        <input type="text">
+                        <div class="row">
+                            <div>
+                                <label>Age</label>
+                                <input type="number">
+                            </div>
+                            <div>
+                                <label>Contact Number</label>
+                                <input type="text">
+                            </div>
+                        </div>
+                        <label>Email</label>
+                        <input type="email">
+                        <label>Enter your username</label>
+                        <input type="text">
+                        <label>Enter your password</label>
+                        <input type="password">
+                        <div class="terms">
+                            <input type="checkbox">
+                            <span>I accept the Terms of Use and Privacy Policy</span>
+                        </div>
+                        <button class="submit-btn" type="button">Create my account</button>
+                    </form>
+                </div>
